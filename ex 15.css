@@ -1,0 +1,55 @@
+.container {
+    background-color: bisque;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.container-attachment {
+    background-color: black;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    color: greenyellow;
+}
+.container-image {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/500px-Altja_j%C3%B5gi_Lahemaal.jpg");
+    background-attachment:scroll;
+    background-repeat:repeat-x;
+    background-size:50%;
+    background-position: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    color: darksalmon;
+}
+.sub {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+    padding: 20px;
+}
+.box {
+    padding: 20px;
+    margin: 20px 0;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+}
+.hex-box {
+    background-color: #3498db; 
+}
+.rgb-box {
+    background-color: rgb(255, 99, 71); 
+}
+.hsl-box {
+    background-color: hsl(120, 60%, 45%); 
+}
+.linear-box {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+}
+.radial-box {
+    background: radial-gradient(circle, #8e44ad, #2c3e50);
+}
